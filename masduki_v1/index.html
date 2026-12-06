@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Warung Masduki | Oleh-Oleh Khas Pekalongan</title>
+  <meta name="description"
+    content="Oleh-oleh khas Pekalongan dari Warung Masduki: megono kaleng siap santap, bumbu garang asem, bumbu soto tauto, sambel pecel, uyah tempe, dan Teh Masduki.">
+
+  <!-- Favicon menggunakan logo asli Warung Masduki -->
+  <link rel="icon" type="image/jpeg" href="images/logo.jpg">
+
+  <!-- Font Google (Fraunces untuk judul editorial, Plus Jakarta Sans untuk isi teks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet utama (path relatif agar siap di-hosting statis) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Tautan aksesibilitas keyboard untuk langsung lompat ke konten utama -->
+  <a class="skip-link" href="#beranda">Langsung ke konten utama</a>
+
+  <!-- =====================================================================
+       BAGIAN 1 (WAJIB): HEADER & NAVIGASI RESPONSIF
+       Fitur tugas: Navigasi antarbagian satu halaman, menu hamburger di layar
+       kecil, dan tombol CTA WhatsApp.
+       ===================================================================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand" aria-label="Warung Masduki - Kembali ke beranda">
+        <img src="images/logo.jpg" alt="Logo Masduki" class="brand-logo" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-name">Warung Masduki</span>
+          <span class="brand-sub">Oleh-Oleh Khas Pekalongan</span>
+        </span>
+      </a>
+
+      <!-- Tombol hamburger untuk layar mobile -->
+      <button type="button" class="nav-toggle" id="navToggle" aria-controls="navMenu" aria-expanded="false"
+        aria-label="Buka menu navigasi">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <!-- Menu navigasi antarbagian -->
+      <nav class="site-nav" id="navMenu" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="#beranda" class="nav-link">Beranda</a></li>
+          <li><a href="#tentang" class="nav-link">Tentang</a></li>
+          <li><a href="#produk" class="nav-link">Produk</a></li>
+          <li><a href="#keunggulan" class="nav-link">Keunggulan</a></li>
+          <li><a href="#paket" class="nav-link">Paket</a></li>
+          <li><a href="#galeri" class="nav-link">Galeri</a></li>
+          <li><a href="#kontak" class="nav-link">Kontak</a></li>
+        </ul>
+        <a href="https://wa.me/6285727443661?text=Halo%20Warung%20Masduki%2C%20saya%20mau%20tanya%20oleh-oleh."
+          class="btn btn-wa btn-sm nav-cta" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path
+              d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.77 14.08c-.24.68-1.41 1.3-1.95 1.38-.51.08-1.15.11-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.37 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.81 2.02.96.3.15.49.22.57.35.07.12.07.72-.17 1.4z" />
+          </svg>
+          <span>Pesan WhatsApp</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         BAGIAN 2 (WAJIB): BERANDA / HERO & CTA UTAMA
+         Fitur tugas: Perhatian pertama pengunjung dengan produk bintang
+         Megono Kaleng, pesan utama, serta tombol CTA WhatsApp dan Produk.
+         =================================================================== -->
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Oleh-oleh khas Pekalongan</p>
+          <h1 class="hero-title">Megono Pekalongan, kini bisa dibawa pulang.</h1>
+          <p class="hero-lead">
+            Megono kaleng dari Warung Masduki. Siap santap, bisa dibawa ke mana saja, dan tinggal disajikan dengan nasi
+            hangat.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://wa.me/6285727443661?text=Halo%20Warung%20Masduki%2C%20saya%20mau%20tanya%20megono%20kaleng."
+              class="btn btn-wa" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path
+                  d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.77 14.08c-.24.68-1.41 1.3-1.95 1.38-.51.08-1.15.11-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.37 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.81 2.02.96.3.15.49.22.57.35.07.12.07.72-.17 1.4z" />
+              </svg>
+              <span>Pesan lewat WhatsApp</span>
+            </a>
+            <a href="#produk" class="btn btn-outline">
+              <span>Lihat produk</span>
+              <svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Ringkasan fakta singkat produk utama (alasan promosi: memberi gambaran cepat nilai produk bintang) -->
+          <dl class="hero-facts" aria-label="Ringkasan singkat Megono Kaleng">
+            <div class="hero-fact">
+              <dt>Sejak</dt>
+              <dd>1950-an</dd>
+            </div>
+            <div class="hero-fact">
+              <dt>Berat Bersih</dt>
+              <dd>160 g siap santap</dd>
+            </div>
+            <div class="hero-fact">
+              <dt>Masa Simpan</dt>
+              <dd>1 tahun di kemasan</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-media">
+          <div class="hero-frame">
+            <img src="images/megono-hero.jpg" alt="Tangan membuka kaleng megono Masduki" width="1200" height="1800"
+              fetchpriority="high">
+          </div>
+          <figcaption class="hero-caption">
+            <span class="hero-caption-title">Megono Kaleng Masduki</span>
+            <span class="hero-caption-meta">Kaleng 160 g &middot; Rp35.000</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         BAGIAN 3 (WAJIB): TENTANG KAMI & KISAH MEGONO KALENG
+         Fitur tugas: Membangun kepercayaan melalui sejarah Warung Masduki
+         sejak 1950-an dan latar belakang pengalengan megono.
+         =================================================================== -->
+    <section class="section section-about" id="tentang">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Tentang Warung Masduki</p>
+          <h2 class="section-title">Berawal dari emperan dekat alun-alun.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story reveal">
+            <p>
+              Warung Masduki bermula sekitar tahun 1950-an, ketika Mbah Masduki berjualan di emperan pinggir jalan dekat
+              alun-alun Pekalongan. Megono sudah ada sejak awal, karena megono memang menu sehari-hari orang Pekalongan.
+            </p>
+            <p>
+              Usaha terus berkembang. Kios dibeli, garang asem mulai dijual dan dikenal sebagai Garang Asem Haji
+              Masduki. Sekitar akhir 1970-an hingga 1980-an, garang asem ramai dan menjadi menu utama warung.
+            </p>
+            <p>
+              Usaha diteruskan oleh anak beliau, membuka cabang, dan pada tahun 2013 membuka warung di Jalan Jenderal
+              Sudirman, Kebulen. Kini warung dikelola generasi ketiga keluarga.
+            </p>
+            <p>
+              Saat pandemi, warung sempat sepi dan megono dijual lewat WhatsApp. Megono kaleng pun jadi produk yang
+              paling dicari.
+            </p>
+            <p class="about-extra-note">
+              Selain produk oleh-oleh kering dan bumbu di katalog ini, pihak warung juga memiliki menu olahan lain
+              seperti garang asem frozen food, cumi hitam, dan cumi bertelur yang dapat ditanyakan langsung ke warung.
+            </p>
+            <p class="heritage-footnote">Catatan: angka 1959 tertera pada kemasan megono kaleng Masduki.</p>
+          </div>
+
+          <!-- Lini masa perjalanan warung (elemen visual tambahan, alasan promosi: memudahkan pengunjung menangkap sejarah panjang secara cepat) -->
+          <aside class="timeline-card reveal" aria-label="Jejak perjalanan Warung Masduki">
+            <h3 class="timeline-heading">Jejak Tiga Generasi</h3>
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <span class="timeline-year">1950-an</span>
+                <p>Mbah Masduki mulai berjualan megono di emperan pinggir jalan dekat alun-alun Pekalongan.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-year">Akhir 1970–1980-an</span>
+                <p>Membeli kios dan dikenal luas lewat Garang Asem Haji Masduki yang ramai menjadi menu utama.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-year">2013</span>
+                <p>Membuka warung di Jalan Jenderal Sudirman, Kebulen, dan berkembang bersama penerus keluarga.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-year">Generasi Ketiga</span>
+                <p>Megono kaleng hadir menjawab kebutuhan oleh-oleh praktis dan mulai dipesan luas lewat WhatsApp.</p>
+              </li>
+            </ol>
+          </aside>
+        </div>
+
+        <!-- Kisah khusus Megono Kaleng -->
+        <article class="can-story reveal" aria-labelledby="kisah-kaleng-judul">
+          <div class="can-story-inner">
+            <div class="can-story-head">
+              <p class="eyebrow eyebrow-gold">Kisah Megono Kaleng</p>
+              <h3 id="kisah-kaleng-judul" class="can-story-title">Dari kebutuhan oleh-oleh yang tahan dibawa.</h3>
+            </div>
+            <div class="can-story-body">
+              <p>
+                Pekalongan belum punya oleh-oleh yang mudah dibawa seperti bakpia atau gudeg di Jogja. Banyak orang ragu
+                membawa makanan karena khawatir basi. Peneliti dari Poltekkes Kemenkes mencari produsen megono yang mau
+                dikalengkan, dan hanya Warung Masduki yang menyanggupi.
+              </p>
+              <p>
+                Megono diuji coba di laboratorium di Jogja dengan metode pengawetan pemanasan: dimasukkan ke kaleng
+                kedap udara lalu dipanaskan. Hasil uji menunjukkan bisa bertahan sampai dua tahun, tetapi kemasan diberi
+                masa kedaluwarsa satu tahun.
+              </p>
+              <p class="can-story-note">
+                *Rincian uji coba laboratorium dan masa simpan merujuk pada keterangan pihak Warung Masduki.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         BAGIAN 4 (WAJIB): PRODUK OLEH-OLEH
+         Fitur tugas: Katalog lengkap produk oleh-oleh dengan harga persis,
+         menonjolkan Megono Kaleng sebagai produk utama, tanpa fitur transaksi.
+         =================================================================== -->
+    <section class="section section-products" id="produk">
+      <div class="container">
+        <div class="products-header reveal">
+          <div>
+            <p class="eyebrow">Katalog Oleh-Oleh</p>
+            <h2 class="section-title">Pilihan rasa Pekalongan untuk dibawa pulang.</h2>
+            <p class="section-desc">
+              Semua produk oleh-oleh Warung Masduki siap dipesan lewat WhatsApp atau dibeli langsung di toko.
+            </p>
+          </div>
+          <figure class="products-banner-thumb">
+            <img src="images/etalase-produk.jpg" alt="Etalase oleh-oleh Masduki" width="1600" height="1200"
+              loading="lazy">
+            <figcaption>Etalase oleh-oleh di Warung Masduki</figcaption>
+          </figure>
+        </div>
+
+        <!-- PRODUK BINTANG: MEGONO KALENG (ditonjolkan penuh agar paling kuat secara visual) -->
+        <article class="product-spotlight reveal" aria-labelledby="produk-megono">
+          <div class="spotlight-media">
+            <img src="images/megono-kaleng.jpg" alt="Megono kaleng Masduki 160 g" width="1400" height="892"
+              loading="lazy">
+          </div>
+          <div class="spotlight-body">
+            <span class="badge-star">Produk Utama</span>
+            <h3 id="produk-megono" class="spotlight-title">Megono Kaleng</h3>
+            <p class="spotlight-spec">Kaleng 160 g &middot; Makanan siap santap</p>
+            <p class="spotlight-desc">
+              Sego megono khas Pekalongan dalam kaleng 160 g. Siap santap, cocok dibawa sebagai oleh-oleh atau stok di
+              rumah.
+            </p>
+            <div class="spotlight-footer">
+              <div class="price-block">
+                <span class="price-label">Harga satuan</span>
+                <span class="price-value">Rp35.000</span>
+              </div>
+              <a href="https://wa.me/6285727443661?text=Halo%20Warung%20Masduki%2C%20saya%20mau%20tanya%20megono%20kaleng."
+                class="btn btn-wa" target="_blank" rel="noopener noreferrer">
+                <span>Tanya Megono Kaleng</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- KELOMPOK 1: BUMBU MASAK KHAS (Garang Asem & Soto Tauto, masing-masing tersedia Cup & Sachet) -->
+        <div class="catalog-group-head reveal">
+          <h3>Bumbu Masak Racikan Warung</h3>
+          <p>Tersedia kemasan cup untuk stok masak lebih banyak dan kemasan sachet praktis 50 g (untuk 200 g daging).
+          </p>
+        </div>
+
+        <div class="bumbu-duo-grid">
+          <!-- Bumbu Garang Asem -->
+          <article class="bumbu-card reveal">
+            <div class="bumbu-media-pair">
+              <figure class="bumbu-photo-main">
+                <img src="images/sachet-garang-asem.jpg" alt="Sachet bumbu garang asem Masduki 50 g" width="1000"
+                  height="1332" loading="lazy">
+              </figure>
+              <figure class="bumbu-photo-sub">
+                <img src="images/bumbu-garang-asem-cup.jpg" alt="Bumbu garang asem kemasan cup" width="1000"
+                  height="1332" loading="lazy">
+              </figure>
+            </div>
+            <div class="bumbu-body">
+              <h4 class="product-name">Bumbu Garang Asem</h4>
+              <p class="product-desc">
+                Bumbu garang asem racikan warung. Tersedia cup dan sachet, satu sachet untuk 200 g daging.
+              </p>
+              <ul class="variant-list" aria-label="Varian dan harga Bumbu Garang Asem">
+                <li class="variant-row">
+                  <span class="variant-info">
+                    <strong>Kemasan Cup</strong>
+                    <small>Porsi lebih banyak untuk keluarga</small>
+                  </span>
+                  <span class="variant-price">Rp25.000</span>
+                </li>
+                <li class="variant-row">
+                  <span class="variant-info">
+                    <strong>Sachet 50 g</strong>
+                    <small>Untuk 200 g daging</small>
+                  </span>
+                  <span class="variant-price">Rp10.000</span>
+                </li>
+              </ul>
+              <a href="https://wa.me/6285727443661?text=Halo%20Warung%20Masduki%2C%20saya%20mau%20tanya%20bumbu%20garang%20asem."
+                class="btn btn-outline btn-full" target="_blank" rel="noopener noreferrer">
+                Pesan Bumbu Garang Asem
+              </a>
+            </div>
+          </article>
+
+          <!-- Bumbu Soto Tauto -->
+          <article class="bumbu-card reveal">
+            <div class="bumbu-media-single">
+              <figure class="bumbu-photo-main">
+                <img src="images/sachet-soto-tauto.jpg" alt="Sachet bumbu soto tauto Masduki 50 g" width="1000"
+                  height="1332" loading="lazy">
+              </figure>
+            </div>
+            <div class="bumbu-body">
+              <h4 class="product-name">Bumbu Soto Tauto</h4>
+              <p class="product-desc">
+                Bumbu soto tauto khas Pekalongan. Tersedia cup dan sachet, satu sachet untuk 200 g daging.
+              </p>
+              <ul class="variant-list" aria-label="Varian dan harga Bumbu Soto Tauto">
+                <li class="variant-row">
+                  <span class="variant-info">
+                    <strong>Kemasan Cup</strong>
+                    <small>Porsi lebih banyak untuk keluarga</small>
+                  </span>
+                  <span class="variant-price">Rp30.000</span>
+                </li>
+                <li class="variant-row">
+                  <span class="variant-info">
+                    <strong>Sachet 50 g</strong>
+                    <small>Untuk 200 g daging</small>
+                  </span>
+                  <span class="variant-price">Rp12.000</span>
+                </li>
+              </ul>
+              <a href="https://wa.me/6285727443661?text=Halo%20Warung%20Masduki%2C%20saya%20mau%20tanya%20bumbu%20soto%20tauto."
+                class="btn btn-outline btn-full" target="_blank" rel="noopener noreferrer">
+                Pesan Bumbu Soto Tauto
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- KELOMPOK 2: TIGA VARIAN KEMASAN CUP & SAMBEL PECEL (memanfaatkan rasio lebar alami bumbu-cup-trio.jpg) -->
+        <article class="cup-showcase reveal" aria-labelledby="produk-sambel-pecel">
+          <figure class="cup-showcase-media">
+            <img src="images/bumbu-cup-trio.jpg" alt="Bumbu garang asem, sambel pecel, dan bumbu soto tauto dalam cup"
+              width="1400" height="501" loading="lazy">
+            <figcaption>Tiga pilihan kemasan cup: Bumbu Garang Asem, Sambel Pecel, dan Bumbu Soto Tauto.</figcaption>
+          </figure>
+          <div class="cup-showcase-content">
+            <div>
+              <span class="tag-pill">Kemasan Cup</span>
+              <h4 id="produk-sambel-pecel" class="product-name">Sambel Pecel</h4>
+              <p class="product-desc">
+                Sambel pecel dalam kemasan cup. Praktis disimpan dan tinggal diseduh air hangat untuk pelengkap sayuran
+                atau lauk di rumah.
+              </p>
+            </div>
+            <div class="cup-showcase-action">
+              <div class="price-block">
+                <span class="price-label">Kemasan Cup</span>
+                <span class="price-value">Rp30.000</span>
+              </div>
+              <a href="https://wa.me/6285727443661?text=Halo%20Warung%20Masduki%2C%20saya%20mau%20tanya%20sambel%20pecel."
+                class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                Pesan Sambel Pecel
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- KELOMPOK 3: PELENGKAP DAPUR & TEH (rasio gambar dijaga utuh sesuai catatan aset + label "Foto ilustrasi") -->
+        <div class="catalog-group-head reveal">
+          <h3>Bumbu Marinasi &amp; Teh Racikan Sendiri</h3>
+          <p>Pelengkap masakan sehari-hari dan teh seduh khas Warung Masduki.</p>
+        </div>
+
+        <div class="pantry-grid">
+          <!-- Uyah Tempe -->
+          <article class="pantry-card reveal">
+            <figure class="pantry-media pantry-media-uyah">
+              <img src="images/uyah-tempe.jpg" alt="Uyah tempe Masduki bumbu marinasi 200 g" width="1100" height="895"
+                loading="lazy">
+              <figcaption class="illustration-note">Foto ilustrasi</figcaption>
+            </figure>
+            <div class="pantry-body">
+              <div class="pantry-top">
+                <div>
+                  <h4 class="product-name">Uyah Tempe</h4>
+                  <p class="product-meta">Bumbu marinasi, 200 g</p>
+                </div>
+                <span class="price-value">Rp15.000</span>
+              </div>
+              <p class="product-desc">
+                Bumbu marinasi untuk tempe, mendoan, dan ikan goreng.
+              </p>
+              <a href="https://wa.me/6285727443661?text=Halo%20Warung%20Masduki%2C%20saya%20mau%20tanya%20uyah%20tempe."
+                class="btn btn-outline btn-full" target="_blank" rel="noopener noreferrer">
+                Pesan Uyah Tempe
+              </a>
+            </div>
+          </article>
+
+          <!-- Teh Masduki -->
+          <article class="pantry-card reveal">
+            <figure class="pantry-media pantry-media-teh">
+              <img src="images/teh-masduki.jpg" alt="Teh Masduki asli racikan sendiri" width="1200" height="713"
+                loading="lazy">
+              <figcaption class="illustration-note">Foto ilustrasi</figcaption>
+            </figure>
+            <div class="pantry-body">
+              <div class="pantry-top">
+                <div>
+                  <h4 class="product-name">Teh Masduki</h4>
+                  <p class="product-meta">Asli racikan sendiri, 100% teh alami, 50 g</p>
+                </div>
+                <span class="price-value">Rp15.000</span>
+              </div>
+              <p class="product-desc">
+                Asli racikan sendiri, 100% teh alami. Seduh satu sendok teh (sekitar 3 g) dengan satu cangkir (sekitar
+                200 ml) air panas, atau sesuai selera.
+              </p>
+              <a href="https://wa.me/6285727443661?text=Halo%20Warung%20Masduki%2C%20saya%20mau%20tanya%20Teh%20Masduki."
+                class="btn btn-outline btn-full" target="_blank" rel="noopener noreferrer">
+                Pesan Teh Masduki
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         BAGIAN 5 (WAJIB): KEUNGGULAN BISNIS & TANYA JAWAB SINGKAT
+         Fitur tugas: Menyampaikan 5 keunggulan utama, disclaimer keterangan
+         pihak Masduki, dan tanya jawab singkat seputar megono kaleng.
+         =================================================================== -->
+    <section class="section section-advantages" id="keunggulan">
+      <div class="container advantages-grid">
+        <div class="advantages-col reveal">
+          <p class="eyebrow">Mengapa Oleh-Oleh Masduki</p>
+          <h2 class="section-title">Praktis dibawa, tetap menjaga rasa warung.</h2>
+
+          <ol class="advantage-list">
+            <li class="advantage-item">
+              <span class="advantage-num" aria-hidden="true">01</span>
+              <div>
+                <h3>Siap santap.</h3>
+                <p>Tinggal buka kalengnya, sajikan dengan nasi hangat.</p>
+              </div>
+            </li>
+            <li class="advantage-item">
+              <span class="advantage-num" aria-hidden="true">02</span>
+              <div>
+                <h3>Tahan dibawa.</h3>
+                <p>Dikemas dalam kaleng kedap udara dengan masa simpan satu tahun sesuai tanggal di kemasan.</p>
+              </div>
+            </li>
+            <li class="advantage-item">
+              <span class="advantage-num" aria-hidden="true">03</span>
+              <div>
+                <h3>Bahan apa adanya.</h3>
+                <p>Menurut pihak Masduki, dibuat tanpa pengawet, tanpa MSG, dan tanpa perasa tambahan.</p>
+              </div>
+            </li>
+            <li class="advantage-item">
+              <span class="advantage-num" aria-hidden="true">04</span>
+              <div>
+                <h3>Resep warung asli.</h3>
+                <p>Berjalan sejak 1950-an dan dikelola turun-temurun sampai generasi ketiga.</p>
+              </div>
+            </li>
+            <li class="advantage-item">
+              <span class="advantage-num" aria-hidden="true">05</span>
+              <div>
+                <h3>Berlogo halal.</h3>
+                <p>Logo halal tertera di beberapa kemasan bumbu dan teh.</p>
+              </div>
+            </li>
+          </ol>
+
+          <p class="disclaimer-note">
+            <em>Keterangan bahan dan masa simpan berdasarkan penjelasan pihak Warung Masduki. Lihat label pada
+              kemasan.</em>
+          </p>
+        </div>
+
+        <!-- Tanya jawab singkat (fitur promosi tambahan yang digabung di Keunggulan:
+             alasan promosi = menjawab keraguan umum pembeli baru sebelum memesan megono kaleng) -->
+        <aside class="faq-box reveal" aria-labelledby="faq-judul">
+          <p class="eyebrow">Tanya Jawab Singkat</p>
+          <h3 id="faq-judul" class="faq-title">Hal yang sering ditanyakan soal Megono Kaleng</h3>
+
+          <div class="faq-list">
+            <div class="faq-item">
+              <h4>
+                <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1"
+                  id="faq-btn-1">
+                  <span>Kenapa megono kaleng warnanya lebih gelap?</span>
+                  <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M6 9l6 6 6-6" />
+                  </svg>
+                </button>
+              </h4>
+              <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+                <p>Megono dimasak setengah matang lalu dipanaskan lagi saat pengalengan, sehingga warnanya lebih gelap
+                  dari megono biasa.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h4>
+                <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2"
+                  id="faq-btn-2">
+                  <span>Apakah memakai cabai, tomat, dan petai?</span>
+                  <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M6 9l6 6 6-6" />
+                  </svg>
+                </button>
+              </h4>
+              <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+                <p>Tidak. Menurut keterangan pihak Warung Masduki, bahan-bahan itu tidak bisa masuk kaleng, jadi megono
+                  kaleng dibuat tanpa ketiganya.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h4>
+                <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3"
+                  id="faq-btn-3">
+                  <span>Bisa tahan berapa lama?</span>
+                  <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M6 9l6 6 6-6" />
+                  </svg>
+                </button>
+              </h4>
+              <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+                <p>Satu tahun sesuai tanggal kedaluwarsa di kemasan.</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         BAGIAN 6 (FITUR PROMOSI TAMBAHAN - OPSIONAL): PAKET USULAN & CARA PESAN
+         Alasan promosi: Membantu pembeli memilih kombinasi oleh-oleh sesuai
+         kebutuhan (keluarga, hobi masak, buah tangan santai) dan memperjelas
+         alur pemesanan lewat WhatsApp tanpa keranjang belanja.
+         =================================================================== -->
+    <section class="section section-packages" id="paket">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Inspirasi Pilihan Oleh-Oleh</p>
+          <h2 class="section-title">Usulan paket oleh-oleh Masduki.</h2>
+          <p class="package-disclaimer">
+            <em>Usulan paket dari kelompok kami. Total dihitung dari harga satuan, belum ada diskon.</em>
+          </p>
+        </div>
+
+        <div class="package-grid">
+          <!-- Paket Keluarga -->
+          <article class="package-card package-card-featured reveal">
+            <div class="package-head">
+              <span class="package-tag">Untuk dinikmati bersama</span>
+              <h3>Paket Keluarga</h3>
+            </div>
+            <ul class="package-items">
+              <li><span>Megono Kaleng (160&nbsp;g)</span><span>Rp35.000</span></li>
+              <li><span>Bumbu Garang Asem Cup</span><span>Rp25.000</span></li>
+              <li><span>Bumbu Soto Tauto Cup</span><span>Rp30.000</span></li>
+            </ul>
+            <div class="package-footer">
+              <div class="package-total">
+                <span>Total harga satuan</span>
+                <strong>Rp90.000</strong>
+              </div>
+              <a href="https://wa.me/6285727443661?text=Halo%20Warung%20Masduki%2C%20saya%20mau%20tanya%20megono%20kaleng%2C%20bumbu%20garang%20asem%20cup%2C%20dan%20bumbu%20soto%20tauto%20cup."
+                class="btn btn-wa btn-full" target="_blank" rel="noopener noreferrer">
+                Tanya Pilihan Ini
+              </a>
+            </div>
+          </article>
+
+          <!-- Paket Dapur -->
+          <article class="package-card reveal">
+            <div class="package-head">
+              <span class="package-tag">Untuk yang suka masak</span>
+              <h3>Paket Dapur</h3>
+            </div>
+            <ul class="package-items">
+              <li><span>Bumbu Garang Asem Sachet (50&nbsp;g)</span><span>Rp10.000</span></li>
+              <li><span>Bumbu Soto Tauto Sachet (50&nbsp;g)</span><span>Rp12.000</span></li>
+              <li><span>Uyah Tempe (200&nbsp;g)</span><span>Rp15.000</span></li>
+              <li><span>Sambel Pecel Cup</span><span>Rp30.000</span></li>
+            </ul>
+            <div class="package-footer">
+              <div class="package-total">
+                <span>Total harga satuan</span>
+                <strong>Rp67.000</strong>
+              </div>
+              <a href="https://wa.me/6285727443661?text=Halo%20Warung%20Masduki%2C%20saya%20mau%20tanya%20bumbu%20garang%20asem%20sachet%2C%20bumbu%20soto%20tauto%20sachet%2C%20uyah%20tempe%2C%20dan%20sambel%20pecel%20cup."
+                class="btn btn-outline btn-full" target="_blank" rel="noopener noreferrer">
+                Tanya Pilihan Ini
+              </a>
+            </div>
+          </article>
+
+          <!-- Paket Santai -->
+          <article class="package-card reveal">
+            <div class="package-head">
+              <span class="package-tag">Untuk teman atau tetangga</span>
+              <h3>Paket Santai</h3>
+            </div>
+            <ul class="package-items">
+              <li><span>Megono Kaleng (160&nbsp;g)</span><span>Rp35.000</span></li>
+              <li><span>Teh Masduki (50&nbsp;g)</span><span>Rp15.000</span></li>
+            </ul>
+            <div class="package-footer">
+              <div class="package-total">
+                <span>Total harga satuan</span>
+                <strong>Rp50.000</strong>
+              </div>
+              <a href="https://wa.me/6285727443661?text=Halo%20Warung%20Masduki%2C%20saya%20mau%20tanya%20megono%20kaleng%20dan%20Teh%20Masduki."
+                class="btn btn-outline btn-full" target="_blank" rel="noopener noreferrer">
+                Tanya Pilihan Ini
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Cara pesan sederhana -->
+        <div class="order-steps reveal" aria-labelledby="cara-pesan-judul">
+          <h3 id="cara-pesan-judul" class="order-steps-title">Cara pesan oleh-oleh</h3>
+          <ol class="steps-grid">
+            <li class="step-item">
+              <span class="step-badge">1</span>
+              <div>
+                <strong>Pilih oleh-olehnya.</strong>
+                <p>Lihat daftar produk atau kombinasi paket yang sesuai kebutuhan Anda.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-badge">2</span>
+              <div>
+                <strong>Chat lewat WhatsApp.</strong>
+                <p>Sebutkan nama produk dan jumlah yang ingin dipesan.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-badge">3</span>
+              <div>
+                <strong>Ambil atau tanyakan pengiriman.</strong>
+                <p>Ambil langsung di toko, atau tanyakan pengiriman ke pihak Masduki.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         BAGIAN 7 (WAJIB): GALERI FOTO ETALASE
+         Fitur tugas: Grid galeri responsif, setiap foto memiliki alt text
+         yang jelas. Dilengkapi pratinjau pembesar foto (alasan promosi:
+         memudahkan pengunjung melihat detail kemasan dan piagam halal di toko).
+         =================================================================== -->
+    <section class="section section-gallery" id="galeri">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Galeri Toko</p>
+          <h2 class="section-title">Etalase oleh-oleh Masduki.</h2>
+          <p class="section-desc">
+            Potret etalase produk oleh-oleh langsung dari toko, mulai dari megono kaleng, bumbu kemasan cup dan sachet,
+            hingga piagam kebijakan halal di dinding warung.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item-wide reveal">
+            <button type="button" class="gallery-btn" data-gallery-index="0"
+              aria-label="Perbesar foto: Etalase oleh-oleh Masduki tampak lebar dengan piagam kebijakan halal di dinding">
+              <img src="images/galeri-4.jpg"
+                alt="Etalase oleh-oleh Masduki tampak lebar dari sudut bawah, terlihat jajaran produk dan piagam kebijakan halal di dinding toko"
+                width="1400" height="1050" loading="lazy">
+              <span class="gallery-overlay">Tampak lebar &amp; piagam kebijakan halal di dinding</span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <button type="button" class="gallery-btn" data-gallery-index="1"
+              aria-label="Perbesar foto: Etalase oleh-oleh Masduki dari sudut kanan atas">
+              <img src="images/galeri-1.jpg"
+                alt="Etalase oleh-oleh Masduki dari sudut kanan atas, menampilkan megono kaleng, bumbu cup, uyah tempe, dan sachet"
+                width="1400" height="1050" loading="lazy">
+              <span class="gallery-overlay">Sudut kanan atas etalase</span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <button type="button" class="gallery-btn" data-gallery-index="2"
+              aria-label="Perbesar foto: Etalase oleh-oleh Masduki tampak depan jarak dekat">
+              <img src="images/galeri-3.jpg"
+                alt="Etalase oleh-oleh Masduki tampak depan jarak dekat, memperlihatkan teh, megono kaleng, dan tiga bumbu kemasan cup"
+                width="1400" height="1050" loading="lazy">
+              <span class="gallery-overlay">Tampak depan jarak dekat</span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <button type="button" class="gallery-btn" data-gallery-index="3"
+              aria-label="Perbesar foto: Etalase oleh-oleh Masduki dari sudut serong atas">
+              <img src="images/galeri-2.jpg"
+                alt="Etalase oleh-oleh Masduki dari sudut serong atas, terlihat rak kayu dan stok megono kaleng di bawah meja kaca"
+                width="1400" height="1050" loading="lazy">
+              <span class="gallery-overlay">Sudut serong atas &amp; stok kaleng</span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <button type="button" class="gallery-btn" data-gallery-index="4"
+              aria-label="Perbesar foto: Etalase oleh-oleh Masduki dari sisi kanan">
+              <img src="images/galeri-5.jpg"
+                alt="Etalase oleh-oleh Masduki tampak tinggi dari samping kanan, menampilkan seluruh varian di meja kayu dan rak toko"
+                width="1400" height="1050" loading="lazy">
+              <span class="gallery-overlay">Tampak tinggi dari sisi kanan</span>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         BAGIAN 8 (WAJIB): KONTAK, CTA & FORMULIR WHATSAPP
+         Fitur tugas: Informasi dua cabang toko (Cabang Utama Kebulen dan
+         Cabang Alun-Alun), kontak WhatsApp & Instagram, serta formulir
+         dengan validasi JavaScript yang membuka wa.me (tanpa backend).
+         =================================================================== -->
+    <section class="section section-contact" id="kontak">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">Kontak &amp; Pemesanan</p>
+          <h2 class="section-title">Mampir ke toko, atau pesan lewat WhatsApp.</h2>
+          <p class="section-desc">
+            Warung Masduki hadir di dua lokasi di Pekalongan dengan cabang utama di Kebulen. Tanyakan ketersediaan stok
+            oleh-oleh sebelum berkunjung atau pesan lewat WhatsApp.
+          </p>
+
+          <!-- Daftar dua cabang lokasi Warung Masduki + tautan Google Maps
+               (Alasan promosi: memudahkan wisatawan luar kota membuka rute langsung ke toko) -->
+          <div class="branch-list" aria-label="Lokasi cabang Warung Masduki">
+            <article class="branch-card branch-card-main">
+              <div class="branch-head">
+                <h3 class="branch-title">Cabang Jl. Jenderal Sudirman (Kebulen)</h3>
+                <span class="branch-badge branch-badge-main">Cabang Utama</span>
+              </div>
+              <p class="branch-line">
+                <svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z" />
+                  <circle cx="12" cy="11" r="2.2" />
+                </svg>
+                <span>Jl. Jenderal Sudirman No.169, Kebulen, Kec. Pekalongan Bar., Kota Pekalongan, Jawa Tengah
+                  51112</span>
+              </p>
+              <p class="branch-line branch-hours">
+                <svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
+                </svg>
+                <span>Setiap hari, 07.00 – 22.00 WIB</span>
+              </p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Warung+Masduki%2C+Jl.+Jenderal+Sudirman+No.169%2C+Kebulen%2C+Kec.+Pekalongan+Bar.%2C+Kota+Pekalongan%2C+Jawa+Tengah+51112"
+                class="branch-map-link" target="_blank" rel="noopener noreferrer"
+                aria-label="Buka lokasi Cabang Kebulen di Google Maps">
+                <span>Buka di Google Maps</span>
+                <svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </a>
+            </article>
+
+            <article class="branch-card">
+              <div class="branch-head">
+                <h3 class="branch-title">Cabang Alun-Alun</h3>
+                <span class="branch-badge">Lokasi Pertama</span>
+              </div>
+              <p class="branch-line">
+                <svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z" />
+                  <circle cx="12" cy="11" r="2.2" />
+                </svg>
+                <span>Kompleks Travel, Jl. Alun-Alun Utara, Keputran, Kec. Pekalongan Tim., Kota Pekalongan, Jawa Tengah
+                  51128</span>
+              </p>
+              <p class="branch-line branch-hours">
+                <svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
+                </svg>
+                <span>Setiap hari, 06.30 – 23.45 WIB</span>
+              </p>
+              <a href="https://maps.app.goo.gl/NLNpM5BcqinxRAFU9" class="branch-map-link" target="_blank"
+                rel="noopener noreferrer" aria-label="Buka lokasi Cabang Alun-Alun di Google Maps">
+                <span>Buka di Google Maps</span>
+                <svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </a>
+            </article>
+          </div>
+
+          <dl class="contact-details">
+            <div class="contact-row">
+              <dt>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.77 14.08c-.24.68-1.41 1.3-1.95 1.38-.51.08-1.15.11-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.37 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.81 2.02.96.3.15.49.22.57.35.07.12.07.72-.17 1.4z" />
+                </svg>
+                <span>WhatsApp</span>
+              </dt>
+              <dd>
+                <a href="https://wa.me/6285727443661?text=Halo%20Warung%20Masduki%2C%20saya%20mau%20tanya%20oleh-oleh."
+                  target="_blank" rel="noopener noreferrer">0857-2744-3661</a>
+              </dd>
+            </div>
+
+            <div class="contact-row">
+              <dt>
+                <svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+                <span>Instagram</span>
+              </dt>
+              <dd>
+                <a href="https://www.instagram.com/warungmasduki" target="_blank"
+                  rel="noopener noreferrer">@warungmasduki</a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Formulir pesan yang diarahkan ke WhatsApp -->
+        <div class="contact-form-card reveal">
+          <h3 class="form-title">Kirim pesan</h3>
+          <p class="form-subtitle">Isi nama dan pesan Anda, lalu klik tombol di bawah untuk langsung membuka chat
+            WhatsApp.</p>
+
+          <form id="waForm" novalidate>
+            <div class="form-group">
+              <label for="inputNama">Nama</label>
+              <input type="text" id="inputNama" name="nama" autocomplete="name"
+                placeholder="Nama lengkap atau panggilan Anda" aria-describedby="errorNama" required>
+              <p class="field-error" id="errorNama" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="inputPesan">Pesan</label>
+              <textarea id="inputPesan" name="pesan" rows="4" placeholder="Contoh: mau pesan 2 megono kaleng"
+                aria-describedby="errorPesan" required></textarea>
+              <p class="field-error" id="errorPesan" role="alert" aria-live="polite"></p>
+            </div>
+
+            <button type="submit" class="btn btn-wa btn-full">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path
+                  d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.77 14.08c-.24.68-1.41 1.3-1.95 1.38-.51.08-1.15.11-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.37 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.81 2.02.96.3.15.49.22.57.35.07.12.07.72-.17 1.4z" />
+              </svg>
+              <span>Kirim lewat WhatsApp</span>
+            </button>
+
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       BAGIAN 9 (WAJIB): FOOTER
+       Fitur tugas: Identitas merek, tautan cepat, dan keterangan hak cipta
+       prototype tugas kuliah.
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo.jpg" alt="Logo Masduki" class="footer-logo" width="48" height="48">
+        <div>
+          <p class="footer-title">Warung Masduki</p>
+          <p class="footer-tagline">Oleh-oleh khas Pekalongan &middot; Sejak 1950-an</p>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Navigasi footer">
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#produk">Produk</a>
+        <a href="#keunggulan">Keunggulan</a>
+        <a href="#paket">Paket</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; Warung Masduki, Pekalongan. Prototype tugas Web Programming, UIN K.H. Abdurrahman Wahid Pekalongan.</p>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       ELEMEN TAMBAHAN: LIGHTBOX PRATINJAU GALERI
+       Alasan promosi: Memungkinkan pengunjung memeriksa foto etalase dan
+       piagam kebijakan halal lebih jelas tanpa meninggalkan halaman.
+       ===================================================================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Tutup pratinjau foto">
+        <svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+      <figure class="lightbox-figure">
+        <img id="lightboxImg" alt="">
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+      <div class="lightbox-controls">
+        <button type="button" class="lightbox-nav" id="lightboxPrev" aria-label="Foto sebelumnya">Sebelumnya</button>
+        <span class="lightbox-counter" id="lightboxCounter"></span>
+        <button type="button" class="lightbox-nav" id="lightboxNext" aria-label="Foto berikutnya">Berikutnya</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script interaksi halaman (path relatif) -->
+  <script src="script.js"></script>
+</body>
+
+</html>
