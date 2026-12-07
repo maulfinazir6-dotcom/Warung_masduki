@@ -905,7 +905,7 @@ ol {
   flex-shrink: 0;
 }
 
-/* Pelengkap Dapur & Teh (Uyah Tempe & Teh Masduki — tanpa crop/zoom ke bawah, proporsi asli) */
+/* Pelengkap Dapur & Teh (Uyah Tempe & Teh Masduki — penuh selebar kolom dengan tinggi seragam) */
 .pantry-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -923,29 +923,24 @@ ol {
 }
 
 .pantry-media {
-  background-color: #ece4d6;
-  padding: 16px 16px 10px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  background-color: var(--bg-kraft);
   border-bottom: 1px solid var(--border-soft);
+  overflow: hidden;
 }
 
-/* Menjaga gambar asli tampil utuh tanpa diperbesar atau dipotong ulang ke bagian bawah label */
 .pantry-media img {
   width: 100%;
-  height: 240px;
-  object-fit: contain;
-  border-radius: var(--radius-sm);
+  height: 320px;
+  object-fit: cover;
+  object-position: center;
 }
 
-.illustration-note {
-  margin-top: 8px;
-  align-self: flex-end;
-  font-size: 0.76rem;
-  font-style: italic;
-  color: var(--text-muted);
+.pantry-media-uyah img {
+  object-position: center 72%;
+}
+
+.pantry-media-teh img {
+  object-position: center 45%;
 }
 
 .pantry-body {
@@ -1806,7 +1801,7 @@ ol {
   }
 
   .pantry-media img {
-    height: 200px;
+    height: 220px;
   }
 
   .pantry-top {
